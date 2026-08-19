@@ -1,0 +1,82 @@
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 20px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.chat {
+  background-color: aliceblue;
+  padding: 20px;
+  border-radius: 16px;
+  width: 60%;
+  margin: 5px;
+}
+
+.msg {
+  background-color: dodgerblue;
+  color: white;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.btn {
+  background-color: dodgerblue;
+  padding: 10px;
+  color: #fff;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.new {
+  background-color: aliceblue;
+  padding: 25px;
+  border-radius: 16px;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.new input,
+.new textarea {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.new input:focus,
+.new textarea:focus {
+  border: 1px solid dodgerblue;
+}
+
+.new textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.btn:hover {
+  background-color: #093c66;
+  color: #ccc;
+}
+
+.edit {
+  background-color: #b1e2f7;
+  color: black;
+}
